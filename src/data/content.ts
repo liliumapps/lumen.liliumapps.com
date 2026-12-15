@@ -1,7 +1,7 @@
-// What the home page says about Lumen, kept here so llms.txt (gatsby-node.js)
+// What the home page says about Lumen, kept here so llms.txt (site.config.ts)
 // says the same. Each feature has a screenshot of its own:
 // static/screens/<screen>.webp (see README).
-const features = [
+export const features = [
   {
     screen: "browse",
     eyebrow: "Browse",
@@ -40,13 +40,13 @@ const features = [
   },
 ]
 
-const more = [
+export const more: [string, string][] = [
   ["Safe by default", "Copy and move with pause and cancel. Conflicts always ask, and the trash has undo."],
   ["Made for your phone", "Light and dark, wallpaper colours, tablets and foldables, and 12 languages."],
   ["Every place, one app", "Phone storage, cards, archives, folders from other apps, and the trash, side by side."],
 ]
 
-const principles = [
+export const principles: [string, string][] = [
   ["No account", "Nothing to sign up for. Lumen works the moment you open it."],
   ["No tracking", "No analytics, nothing that watches what you do."],
   ["Your files stay put", "Nothing leaves your phone unless you share it, and then only to whom you choose."],
@@ -55,7 +55,7 @@ const principles = [
 // Questions people ask about Lumen, answered from what the app does (its
 // manifest and the privacy policy). Shown on the home page, in its FAQ
 // structured data, and in llms.txt.
-const faq = [
+export const faq: [string, string][] = [
   [
     "Does Lumen collect my data?",
     "No. Lumen has no account, no analytics, and no crash reporting. Your files and your activity stay on your phone.",
@@ -92,7 +92,7 @@ const faq = [
 
 // Where reviews come from. Add a source here (say, reddit) and use its key in
 // a review below; the home page links each review to its source.
-const reviewSources = {
+export const reviewSources = {
   play: {
     label: "Google Play",
     // Play shows reviews by the visitor's country, and only India has them
@@ -106,7 +106,7 @@ const reviewSources = {
 // never reword one). Authors as first name and initial. `url` is optional and
 // links the review itself where the source has one (Reddit does, Play doesn't).
 // Play rating as of 20 Nov 2026: 4.8 from 20 reviews.
-const reviews = [
+export const reviews = [
   {
     source: "play",
     author: "Moses S.",
@@ -157,12 +157,10 @@ const reviews = [
 ]
 
 // Short facts for llms.txt.
-const facts = [
+export const facts = [
   "On Google Play",
   "Android 8 and up: phones, tablets, and foldables",
   "12 languages",
   "No account, no analytics, no crash reporting",
   "Made by Lilium Apps (https://liliumapps.com)",
 ]
-
-module.exports = { features, more, principles, reviews, reviewSources, faq, facts }

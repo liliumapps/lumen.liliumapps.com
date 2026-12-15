@@ -1,0 +1,34 @@
+---
+// The home page, built from the theme's sections; its words are in
+// src/data/content.ts so llms.txt says the same.
+import site from "../../site.config"
+import Base from "@liliumapps/web/layouts/Base.astro"
+import Hero from "@liliumapps/web/components/Hero.astro"
+import StoreButton from "@liliumapps/web/components/StoreButton.astro"
+import Features from "@liliumapps/web/components/Features.astro"
+import Principles from "@liliumapps/web/components/Principles.astro"
+import Reviews from "@liliumapps/web/components/Reviews.astro"
+import Faq from "@liliumapps/web/components/Faq.astro"
+import LatestPosts from "@liliumapps/web/components/LatestPosts.astro"
+import Cta from "@liliumapps/web/components/Cta.astro"
+import { appJsonLd, faqJsonLd } from "@liliumapps/web/seo"
+import { faq, features, more, principles, reviews, reviewSources } from "../data/content"
+---
+<Base path="/" jsonLd={[appJsonLd(site), faqJsonLd(faq)]}>
+  <Hero
+    pill={["New", "Copy speed and time left, live in the status bar"]}
+    title="Every file on your phone. Fast, private, and yours."
+    sub="Lumen is a file manager for Android that browses, finds, previews, and cleans up, with no account and no tracking."
+    note="Free · Android 8 and up · Phones, tablets, and foldables"
+    screen={{ name: "hero", label: "Lumen's home screen: storage, recent files, and file types" }}
+  >
+    <StoreButton class="button light" campaign="hero" />
+    <a class="button ghost" href="#features">See what it does</a>
+  </Hero>
+  <Features heading="A file manager that feels like the rest of your phone" items={features} more={more} />
+  <Principles heading="Your files belong to you, not to an app" items={principles} />
+  <Reviews heading="What people say about Lumen" items={reviews} sources={reviewSources} />
+  <Faq items={faq} />
+  <LatestPosts />
+  <Cta heading="Try Lumen today" line="Free on Google Play." />
+</Base>

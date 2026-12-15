@@ -2,17 +2,16 @@
   "name": "lumen.liliumapps.com",
   "private": true,
   "description": "lumen.liliumapps.com — the Lumen file manager website",
-  "version": "1.0.0",
+  "version": "2.0.0",
+  "type": "module",
   "scripts": {
-    "develop": "gatsby develop",
-    "start": "gatsby develop",
-    "build": "gatsby build",
-    "serve": "gatsby serve",
-    "clean": "gatsby clean"
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro build && node ../../liliumapps/lilium-web/scripts/check-site.mjs dist"
   },
   "dependencies": {
-    "gatsby": "^5.14.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "@liliumapps/web": "file:../../liliumapps/lilium-web",
+    "astro": "^7.5.1"
   }
 }
