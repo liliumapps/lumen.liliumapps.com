@@ -16,6 +16,12 @@ export default defineSite({
     news: { title: "News", intro: "Announcements and longer reads about Lumen." },
     releases: { title: "Release notes", intro: "What changed in each version of Lumen, as it appears in the app's What's new." },
   },
+  screens: {
+    share: "Lumen's Share tab showing phone-to-phone Wi-Fi sharing and the Access via browser switch",
+    preview: "Lumen's built-in viewer displaying a PDF trail guide",
+    search: "Lumen's Search screen filtering PDF files across storage, with a button to pin the search",
+    analyze: "Lumen's Analyze screen breaking down storage by category, cleanup suggestions marked for review, and largest folders",
+  },
   llms: {
     about: "is a file manager for Android by Lilium Apps.",
     facts,
